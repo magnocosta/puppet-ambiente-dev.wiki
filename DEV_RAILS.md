@@ -2,6 +2,9 @@
 Essa máquina vem com os itens abaixo configurados e prontos para serem utilizados:
   
 * Mysql;
+* Git
+* Vim;
+* Curl;
 * RVM;
 * Versão do Ruby "ruby-2.0.0-p247";
 * Usuário "admin" para o gerenciamento do sistema;
