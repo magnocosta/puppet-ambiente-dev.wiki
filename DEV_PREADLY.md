@@ -3,6 +3,9 @@ Essa máquina vem com os itens abaixo configurados e prontos para serem utilizad
   
 * MongoDB;
 * Redis;
+* Git
+* Vim;
+* Curl;
 * RVM;
 * Versão do Ruby "ruby-2.1.2";
 * Usuário "admin" para o gerenciamento do sistema;
